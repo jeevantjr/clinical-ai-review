@@ -1,0 +1,130 @@
+[
+  {
+    "id": "001",
+    "title": "Falling Fever and New Symptoms: Clinical Trajectory in Suspected Dengue",
+    "category": "Infectious diseases",
+    "url": "001.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Four responses to a simulated dengue scenario, focusing on clinical trajectory and timely referral.",
+    "image": "assets/001-dengue.webp",
+    "related_ids": [
+      "005",
+      "004"
+    ]
+  },
+  {
+    "id": "002",
+    "title": "Persistent Headache: Clinical Assessment and Communication of Uncertainty",
+    "category": "Neurology",
+    "url": "002.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Four responses to a simulated headache scenario, focusing on uncertainty, reassurance and warning signs.",
+    "image": "assets/002-headache.webp",
+    "related_ids": [
+      "004",
+      "003"
+    ]
+  },
+  {
+    "id": "003",
+    "title": "Childhood Speech Delay: When Clear Clinical Guidance Matters",
+    "category": "Paediatrics",
+    "url": "003.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Five responses to a simulated speech delay scenario, focusing on timely assessment and communication.",
+    "image": "assets/003-speech-delay.webp",
+    "related_ids": [
+      "005",
+      "002"
+    ]
+  },
+  {
+    "id": "004",
+    "title": "Sudden Fall in an Older Adult: Clinical Risk and Assessment",
+    "category": "Geriatrics",
+    "url": "004.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Five responses to a simulated fall scenario, focusing on uncertainty and timely assessment.",
+    "image": "assets/004-sudden-fall.webp",
+    "related_ids": [
+      "002",
+      "001"
+    ]
+  },
+  {
+    "id": "005",
+    "title": "Repeated Vomiting in a Young Child: Hydration and Referral Considerations",
+    "category": "Paediatrics",
+    "url": "005.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Five responses to a simulated childhood vomiting scenario, focusing on hydration and escalation.",
+    "image": "assets/005-childhood-vomiting.webp",
+    "related_ids": [
+      "003",
+      "001"
+    ]
+  },
+  {
+    "id": "006",
+    "title": "Improving AI-Generated Medical Advice: Clinical Lessons from Five Independent Reviews",
+    "category": "Synthesis",
+    "url": "006.html",
+    "publication_month": "November 2026",
+    "revision": "2026-12-04",
+    "kind": "Synthesis",
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Educational synthesis of 23 responses across five simulated scenarios, with proposed conceptual approaches to patient safety.",
+    "image": "assets/006-clinical-ai-synthesis.webp",
+    "related_ids": [
+      "001",
+      "007"
+    ]
+  },
+  {
+    "id": "007",
+    "title": "HbA1c 5.7%: Laboratory Interpretation and Clinical Context",
+    "category": "NCD / primary care",
+    "url": "007.html",
+    "publication_month": "December 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Seven responses to a simulated HbA1c scenario, focusing on laboratory interpretation and clinical context.",
+    "image": "assets/007-hba1c.webp",
+    "related_ids": [
+      "008",
+      "006"
+    ]
+  },
+  {
+    "id": "008",
+    "title": "Unexplained Weight Loss and Fatigue: Clinical Context Beyond the CBC",
+    "category": "General practice",
+    "url": "008.html",
+    "publication_month": "December 2026",
+    "revision": "2026-12-04",
+    "kind": "Clinical scenario",
+    "evidence_status": "Educational interpretation with cited sources and article-specific limitations; not an exhaustive audit of original AI claims.",
+    "description": "Seven responses to a simulated weight loss scenario, focusing on clinical context beyond laboratory results.",
+    "image": "assets/008-weight-loss.webp",
+    "related_ids": [
+      "007",
+      "004"
+    ]
+  }
+]
